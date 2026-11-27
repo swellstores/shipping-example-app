@@ -69,3 +69,7 @@ To see it in action, add an item to a cart in your test storefront and proceed t
 - [Extensions](https://developers.swell.is/apps/extensions)
 - [Functions](https://developers.swell.is/apps/functions)
 - [Settings](https://developers.swell.is/apps/settings)
+
+## License
+
+MIT. See [LICENSE](LICENSE). Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).

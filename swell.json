@@ -1,5 +1,6 @@
 {
   "description": "Another shipping service example app",
+  "repository_url": "https://github.com/swellstores/shipping-example-app",
   "id": "shipping_example",
   "name": "Shipping Example",
   "type": "integration",
